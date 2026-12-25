@@ -347,6 +347,31 @@ section.block{padding:clamp(96px,12vw,160px) 0}
 .test .th img{transition:filter .8s var(--ease),transform .8s var(--ease)}
 .test:hover .th img{transform:scale(1.04)}
 @media(max-width:900px){.duo{grid-template-columns:1fr}.duo figure{min-height:64vh}.nav-cta{display:none}}
+
+/* ===== v5 · mobile perfeito ===== */
+.cred small,.brand span,.anat-note,.duo-note{font-size:11px}
+@media(max-width:900px){
+  .nav-cta{display:inline-block!important;font-size:11px;letter-spacing:.1em}
+}
+@media(max-width:700px){
+  .cine-cap{display:none}
+  .cine-shade{background:linear-gradient(0deg,rgba(5,5,5,.94) 0%,rgba(5,5,5,.72) 45%,rgba(5,5,5,.45) 100%)!important}
+  .creds .wrap{grid-template-columns:1fr!important}
+  .cred,.cred:nth-child(2n),.cred:first-child{padding:28px 0!important;border-right:0!important}
+  .ed{height:86vh}
+  .ed img{object-position:58% 28%!important}
+  .ed-shade{background:linear-gradient(0deg,rgba(5,5,5,.96) 0%,rgba(5,5,5,.82) 32%,rgba(5,5,5,.2) 60%,rgba(5,5,5,0) 75%)!important}
+  .ed-txt{bottom:56px}
+  .ed-q{font-size:30px}
+  .anat-note{bottom:96px;padding:0 16px}
+  .duo figcaption{padding:100px 20px 28px;font-size:19px}
+  footer .soc a{display:inline-block;padding:10px 4px}
+  footer a[href^="mailto"]{display:inline-block;padding:10px 0}
+  .seen span a{display:inline-block;padding:8px 0}
+}
+
+.cine .kicker,.ed .kicker{color:#e6c98f;text-shadow:0 1px 10px rgba(0,0,0,.9),0 0 2px rgba(0,0,0,.8)}
+@media(max-width:700px){.cine-shade{background:linear-gradient(0deg,rgba(5,5,5,.94) 0%,rgba(5,5,5,.7) 45%,rgba(5,5,5,.62) 100%)!important}}
 </style>
 </head>
 <body>
