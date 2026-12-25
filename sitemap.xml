@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://automotoconnection.com.br/</loc><lastmod>2026-12-25</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://automotoconnection.com.br/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://automotoconnection.com.br/img/mario_retrato.webp</image:loc></image:image><image:image><image:loc>https://automotoconnection.com.br/img/og-image.jpg</image:loc></image:image></url>
+<url><loc>https://automotoconnection.com.br/testes/honda-cb1000-hornet/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://automotoconnection.com.br/img/testes/honda-cb1000-hornet.webp</image:loc></image:image></url>
+<url><loc>https://automotoconnection.com.br/testes/haojue-burgman-adx-125/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://automotoconnection.com.br/img/testes/haojue-burgman-adx-125.webp</image:loc></image:image></url>
+<url><loc>https://automotoconnection.com.br/testes/voge-sr3/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://automotoconnection.com.br/img/testes/voge-sr3.webp</image:loc></image:image></url>
+<url><loc>https://automotoconnection.com.br/testes/triumph-trident-660-2025/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://automotoconnection.com.br/img/testes/triumph-trident-660-2025.webp</image:loc></image:image></url>
+<url><loc>https://automotoconnection.com.br/testes/zontes-t501/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://automotoconnection.com.br/img/testes/zontes-t501.webp</image:loc></image:image></url>
+<url><loc>https://automotoconnection.com.br/testes/centro-de-treinamento-triumph/</loc><lastmod>2026-12-25</lastmod><image:image><image:loc>https://automotoconnection.com.br/img/testes/centro-de-treinamento-triumph.webp</image:loc></image:image></url>
 </urlset>

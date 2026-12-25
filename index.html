@@ -34,6 +34,7 @@
 {"@type":"Organization","@id":"https://automotoconnection.com.br/#org","name":"AutoMoto Connection","url":"https://automotoconnection.com.br/","logo":"https://automotoconnection.com.br/img/apple-touch-icon.png","email":"comercial@automotoconnection.com.br","contactPoint":{"@type":"ContactPoint","contactType":"customer service","telephone":"+55-21-96419-1980","email":"comercial@automotoconnection.com.br","availableLanguage":"Portuguese","areaServed":"BR"},"foundingDate":"2020","founder":{"@id":"https://automotoconnection.com.br/#mario"},"sameAs":["https://www.youtube.com/@automotobymariolinhares","https://www.instagram.com/automotoconnection/","https://www.tiktok.com/@automotoconnection"]},
 {"@type":"Service","@id":"https://automotoconnection.com.br/#compra-certa","name":"Compra Certa com o Mário","serviceType":"Consultoria para comprar moto","provider":{"@id":"https://automotoconnection.com.br/#mario"},"areaServed":{"@type":"Country","name":"Brasil"},"offers":[{"@type":"Offer","name":"Conversa técnica","description":"Videochamada com o Mário para decidir qual moto comprar.","price":"297.00","priceCurrency":"BRL","availability":"https://schema.org/InStock","url":"https://automotoconnection.com.br/#compra-certa"},{"@type":"Offer","name":"Compra Certa","description":"Consultoria completa para comprar moto nova ou usada, da escolha à negociação.","price":"597.00","priceCurrency":"BRL","availability":"https://schema.org/InStock","url":"https://automotoconnection.com.br/#compra-certa"}]},
 {"@type":"Service","@id":"https://automotoconnection.com.br/#avaliacao-usada","name":"Usada sem susto","serviceType":"Avaliação de moto usada","provider":{"@id":"https://automotoconnection.com.br/#mario"},"areaServed":{"@type":"Country","name":"Brasil"}},
+{"@type":"ItemList","@id":"https://automotoconnection.com.br/#testes","name":"Últimos testes de motos do Mário Linhares","itemListElement":[{"@type": "ListItem", "position": 1, "url": "https://automotoconnection.com.br/testes/honda-cb1000-hornet/"}, {"@type": "ListItem", "position": 2, "url": "https://automotoconnection.com.br/testes/haojue-burgman-adx-125/"}, {"@type": "ListItem", "position": 3, "url": "https://automotoconnection.com.br/testes/voge-sr3/"}, {"@type": "ListItem", "position": 4, "url": "https://automotoconnection.com.br/testes/triumph-trident-660-2025/"}, {"@type": "ListItem", "position": 5, "url": "https://automotoconnection.com.br/testes/zontes-t501/"}, {"@type": "ListItem", "position": 6, "url": "https://automotoconnection.com.br/testes/centro-de-treinamento-triumph/"}]},
 {"@type":"FAQPage","@id":"https://automotoconnection.com.br/#faq","mainEntity":[
 {"@type":"Question","name":"A consultoria serve para quem é de fora do Rio?","acceptedAnswer":{"@type":"Answer","text":"Sim. A Conversa técnica e a Compra Certa são feitas por videochamada e WhatsApp, de qualquer lugar do Brasil. Só o Acompanhamento e a avaliação presencial de usada são no Rio de Janeiro."}},
 {"@type":"Question","name":"O Mário indica uma marca porque é parceiro dela?","acceptedAnswer":{"@type":"Answer","text":"Não. A indicação parte do seu uso, do seu orçamento e do que ele viu pilotando. Ele não ganha comissão de loja nem de marca — se a moto de uma marca parceira não for a melhor para você, ele fala."}},
@@ -313,6 +314,39 @@ footer a:hover{color:var(--paper)}
   .anat-head{margin-bottom:0}
 }
 @media(prefers-reduced-motion:reduce){.anat{height:auto}.anat-sticky{position:relative;height:auto;padding:100px 0}.part{opacity:1!important;transform:none!important}.chaps{display:grid;gap:18px}.chap{position:relative;opacity:1;transform:none}.cine-bg{animation:none;transform:none}}
+
+/* ===== v4 · padrão luxo ===== */
+section.block{padding:clamp(96px,12vw,160px) 0}
+.navlinks{font-size:12px;letter-spacing:.1em;text-transform:uppercase;gap:32px}
+.nav-cta{color:var(--brass);text-decoration:none;border-bottom:1px solid var(--brass);padding:6px 0;white-space:nowrap}
+.nav-cta:hover{color:var(--paper);border-color:var(--paper)}
+.cred{padding:40px 28px}
+.cred.main p{font-family:var(--serif);font-weight:300;font-size:clamp(24px,2.4vw,32px);line-height:1.1;letter-spacing:-.01em}
+.cred.main{border-top:1px solid var(--brass)}
+.seen{background:var(--ink);color:var(--paper);padding:clamp(56px,7vw,96px) 0;border:0}
+.seen .wrap{justify-content:center;gap:16px 56px}
+.seen small{color:var(--brass);width:100%;text-align:center;margin-bottom:8px}
+.seen span{font-family:var(--serif);font-weight:300;font-size:clamp(20px,2vw,28px);color:rgba(244,239,230,.62);letter-spacing:-.01em}
+.seen a{color:inherit;border-color:var(--lineD)}
+.seen a:hover{color:var(--paper);border-color:var(--paper)}
+.nums{background:var(--ink2);color:var(--paper);padding:clamp(110px,14vw,200px) 0}
+.nums .wrap{gap:48px}
+.num{border-top:1px solid var(--lineD);padding-top:28px}
+.num b{font-size:clamp(64px,8vw,120px);font-weight:300;display:inline-block}
+.num sup{font-family:var(--mono);font-size:13px;letter-spacing:.12em;vertical-align:top;margin-left:6px;color:var(--brass)}
+.num span{color:rgba(244,239,230,.6)}
+.nums .src{color:rgba(244,239,230,.45)}
+.duo{display:grid;grid-template-columns:1.35fr 1fr;gap:2px;background:var(--ink);position:relative}
+.duo figure{margin:0;position:relative;overflow:hidden;min-height:78vh}
+.duo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease)}
+.duo-a img{object-position:65% 40%}.duo-b img{object-position:70% 35%}
+.duo figure:hover img{transform:scale(1.04)}
+.duo figcaption{position:absolute;left:0;right:0;bottom:0;padding:120px 40px 40px;background:linear-gradient(0deg,rgba(5,5,5,.85),rgba(5,5,5,0));color:var(--paper);font-family:var(--serif);font-weight:300;font-size:clamp(20px,1.8vw,26px);line-height:1.25;max-width:640px}
+.duo figcaption span{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-bottom:12px}
+.duo-note{position:absolute;right:16px;top:14px;margin:0;font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:rgba(244,239,230,.5)}
+.test .th img{transition:filter .8s var(--ease),transform .8s var(--ease)}
+.test:hover .th img{transform:scale(1.04)}
+@media(max-width:900px){.duo{grid-template-columns:1fr}.duo figure{min-height:64vh}.nav-cta{display:none}}
 </style>
 </head>
 <body>
@@ -323,7 +357,7 @@ footer a:hover{color:var(--paper)}
     <a class="brand" href="#top"><img src="img/logo-96.png" width="36" height="36" alt="AutoMoto Connection"><div><b>Mário Linhares</b><span>AutoMoto Connection</span></div></a>
     <div class="navlinks">
       <a href="#compra-certa" class="nav-precos">Consultoria</a><a href="#metodo">Método</a><a href="#testes">Testes</a><a href="#sobre">Sobre</a><a href="#marcas">Para marcas</a>
-      <a class="btn btn-gold" href="https://wa.me/5521964191980?text=Ol%C3%A1%20M%C3%A1rio!%20Vim%20pelo%20site." target="_blank" rel="noopener">Falar com o Mário</a>
+      <a class="nav-cta" href="https://wa.me/5521964191980?text=Ol%C3%A1%20M%C3%A1rio!%20Vim%20pelo%20site." target="_blank" rel="noopener">Falar com o Mário</a>
     </div>
   </div>
 </nav>
@@ -386,7 +420,7 @@ footer a:hover{color:var(--paper)}
 </div></div>
 
 <section class="nums"><div class="wrap">
-  <div class="num reveal"><b data-count="30">30</b><sup>MI+</sup><span>visualizações nas redes</span></div>
+  <div class="num reveal"><b data-count="30">30</b><sup>MI</sup><span>visualizações somando todas as redes</span></div>
   <div class="num reveal"><b data-count="12">12</b><sup>MI</sup><span>visualizações no YouTube</span></div>
   <div class="num reveal"><b data-count="686">686</b><span>vídeos publicados desde 2020</span></div>
   <div class="num reveal"><b data-count="128">128</b><sup>MIL</sup><span>seguidores no YouTube, Instagram e TikTok</span></div>
@@ -395,7 +429,7 @@ footer a:hover{color:var(--paper)}
 
 <section class="block dark" id="compra-certa"><div class="wrap">
   <div class="head reveal">
-    <div><span class="kicker">Consultoria para comprar moto</span><h2>Compra Certa <em>com o Mário</em>.</h2></div>
+    <div><span class="kicker">Consultoria para comprar moto</span><h2>Compra Certa com o Mário.</h2></div>
     <p class="lead">Moto é decisão cara — e errar custa mais caro ainda. Em uma conversa eu entendo o seu uso, o seu corpo e o seu bolso, indico os modelos certos e o preço justo de cada um.</p>
   </div>
   <div class="plans">
@@ -437,7 +471,7 @@ footer a:hover{color:var(--paper)}
   <div class="metodo-grid">
     <div class="reveal">
       <span class="kicker">Como eu faço o teste de moto</span>
-      <h2>O Método <em>Serrinha</em>.</h2>
+      <h2>O Método Serrinha.</h2>
       <p class="lead" style="margin-top:24px">Toda moto passa pela mesma régua, no mesmo asfalto: curva, subida, descida e trânsito de verdade. Seis critérios, com nota de 0 a 10 em cada um. Assim, prezados, vocês comparam uma moto com a outra — e não uma opinião com outra.</p>
       <div class="medidas">
         <div>Consumo medido na cidade e na serra</div><div>Autonomia calculada</div>
@@ -459,24 +493,29 @@ footer a:hover{color:var(--paper)}
   </div>
 </div></section>
 
+<section class="duo" aria-label="Mário em campo">
+  <figure class="duo-a"><img src="img/mario_serrinha.webp" width="1800" height="1005" loading="lazy" decoding="async" alt="Mário Linhares com uma Tiger 1200 numa estrada de serra no Rio de Janeiro ao entardecer"><figcaption><span>Na estrada</span>Cada moto é julgada onde ela vai viver: na serra, no trânsito, na viagem.</figcaption></figure>
+  <figure class="duo-b"><img src="img/mario_oficina.webp" width="1600" height="1073" loading="lazy" decoding="async" alt="Mário Linhares inspecionando a pinça de freio de uma moto na oficina"><figcaption><span>Na oficina</span>Antes da opinião, a engenharia: freio, suspensão, acabamento, peça por peça.</figcaption></figure>
+  <p class="duo-note">Imagens produzidas com IA a partir de fotos reais do Mário</p>
+</section>
 <section class="block" id="testes"><div class="wrap">
   <div class="head reveal">
-    <div><span class="kicker">Teste de moto · direto do canal</span><h2>Últimos <em>testes</em>.</h2></div>
+    <div><span class="kicker">Teste de moto · direto do canal</span><h2>Últimos testes.</h2></div>
     <a class="btn btn-line" href="https://www.youtube.com/@automotobymariolinhares" target="_blank" rel="noopener">Ver todos no YouTube</a>
   </div>
   <div class="tests">
-    <a class="test reveal" href="https://www.youtube.com/watch?v=6q_XrX1DvEg" target="_blank" rel="noopener"><div class="th"><img src="img/yt_6q_XrX1DvEg.webp" width="720" height="405" loading="lazy" decoding="async" alt="Review da Honda CB1000 Hornet por Mário Linhares"><span class="badge">Análise · out/2026</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Naked · 1.000 cc</div><h3>Honda CB1000 Hornet</h3><div class="spec">4 cilindros · 147 cv · motor derivado da Fireblade 2017</div></a>
-    <a class="test reveal" href="https://www.youtube.com/watch?v=0MWmKGCeYfI" target="_blank" rel="noopener"><div class="th"><img src="img/yt_0MWmKGCeYfI.webp" width="720" height="405" loading="lazy" decoding="async" alt="Teste do scooter Haojue Burgman ADX 125 por Mário Linhares"><span class="badge">Teste completo · out/2026</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Scooter aventureiro · 125 cc</div><h3>Haojue Burgman ADX 125</h3><div class="spec">Vale a pena ou é só nome? · R$ 16.950 no lançamento</div></a>
-    <a class="test reveal" href="https://www.youtube.com/watch?v=h-KeVKrYD_s" target="_blank" rel="noopener"><div class="th"><img src="img/yt_h-KeVKrYD_s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Teste da Voge SR3 na serra por Mário Linhares"><span class="badge">Teste na serra · nov/2026</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Scooter · 250 cc</div><h3>Voge SR3</h3><div class="spec">244 cc · 25,5 cv · R$ 33.880 no lançamento</div></a>
-    <a class="test reveal" href="https://www.youtube.com/watch?v=Ay2ywvLameA" target="_blank" rel="noopener"><div class="th"><img src="img/yt_Ay2ywvLameA.webp" width="720" height="405" loading="lazy" decoding="async" alt="Teste da Triumph Trident 660 2025 na Serrinha por Mário Linhares"><span class="badge old">Geração anterior</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Naked · 660 cc · teste na Serrinha</div><h3>Triumph Trident 660 2025</h3><div class="spec">3 cil. · 81 cv · 190 kg · banco 805 mm · R$ 50.990 (2025)</div></a>
-    <a class="test reveal" href="https://www.youtube.com/watch?v=fF6FK3rOsAc" target="_blank" rel="noopener"><div class="th"><img src="img/yt_fF6FK3rOsAc.webp" width="720" height="405" loading="lazy" decoding="async" alt="Lançamento da Zontes T501 comentado por Mário Linhares"><span class="badge">Lançamento · nov/2026</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Trail · 500 cc</div><h3>Zontes T501</h3><div class="spec">499 cc · 47 cv · R$ 39.970 no lançamento</div></a>
-    <a class="test reveal" href="https://www.youtube.com/watch?v=SoZXqtS4pog" target="_blank" rel="noopener"><div class="th"><img src="img/yt_SoZXqtS4pog.webp" width="720" height="405" loading="lazy" decoding="async" alt="Mário Linhares no Centro de Treinamento da Triumph" ><span class="badge">Bastidores · nov/2026</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Pós-venda</div><h3>Centro de Treinamento Triumph</h3><div class="spec">Revisão é só óleo e filtro? Fui ver de perto.</div></a>
+    <a class="test reveal" href="testes/honda-cb1000-hornet/"><div class="th"><img src="img/testes/honda-cb1000-hornet.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Review da Honda CB1000 Hornet por Mário Linhares"><span class="badge">Análise · out/2026</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Naked · 1.000 cc</div><h3>Honda CB1000 Hornet</h3><div class="spec">4 cilindros · 147 cv · motor derivado da Fireblade 2017</div></a>
+    <a class="test reveal" href="testes/haojue-burgman-adx-125/"><div class="th"><img src="img/testes/haojue-burgman-adx-125.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Teste do scooter Haojue Burgman ADX 125 por Mário Linhares"><span class="badge">Teste completo · out/2026</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Scooter aventureiro · 125 cc</div><h3>Haojue Burgman ADX 125</h3><div class="spec">Vale a pena ou é só nome? · R$ 16.950 no lançamento</div></a>
+    <a class="test reveal" href="testes/voge-sr3/"><div class="th"><img src="img/testes/voge-sr3.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Teste da Voge SR3 na serra por Mário Linhares"><span class="badge">Teste na serra · nov/2026</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Scooter · 250 cc</div><h3>Voge SR3</h3><div class="spec">244 cc · 25,5 cv · R$ 33.880 no lançamento</div></a>
+    <a class="test reveal" href="testes/triumph-trident-660-2025/"><div class="th"><img src="img/testes/triumph-trident-660-2025.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Teste da Triumph Trident 660 2025 na Serrinha por Mário Linhares"><span class="badge old">Geração anterior</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Naked · 660 cc · teste na Serrinha</div><h3>Triumph Trident 660 2025</h3><div class="spec">3 cil. · 81 cv · 190 kg · banco 805 mm · R$ 50.990 (2025)</div></a>
+    <a class="test reveal" href="testes/zontes-t501/"><div class="th"><img src="img/testes/zontes-t501.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Lançamento da Zontes T501 comentado por Mário Linhares"><span class="badge">Lançamento · nov/2026</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Trail · 500 cc</div><h3>Zontes T501</h3><div class="spec">499 cc · 47 cv · R$ 39.970 no lançamento</div></a>
+    <a class="test reveal" href="testes/centro-de-treinamento-triumph/"><div class="th"><img src="img/testes/centro-de-treinamento-triumph.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Mário Linhares no Centro de Treinamento da Triumph" ><span class="badge">Bastidores · nov/2026</span><span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span></div><div class="meta">Pós-venda</div><h3>Centro de Treinamento Triumph</h3><div class="spec">Revisão é só óleo e filtro? Fui ver de perto.</div></a>
   </div>
 </div></section>
 
 <section class="block metodo" id="sobre" style="background:var(--paper)"><div class="wrap">
   <div class="sobre-grid">
-    <div class="sobre-photo reveal"><img src="img/mario_retrato.webp" width="864" height="1080" loading="lazy" decoding="async" alt="Mário Linhares, Official Rider Triumph Brasil, no Triumph Cast"><small>Mário Linhares no Triumph Cast · Triumph Brasil</small></div>
+    <div class="sobre-photo reveal"><img src="img/mario_retrato.webp" width="1100" height="1366" loading="lazy" decoding="async" alt="Retrato de Mário Linhares, Official Rider Triumph Brasil"><small>Retrato produzido com IA a partir de fotos reais do Mário</small></div>
     <div class="reveal">
       <span class="kicker">Quem é Mário Linhares</span>
       <h2>Motociclismo <em>na veia</em>.</h2>
@@ -492,7 +531,7 @@ footer a:hover{color:var(--paper)}
 </div></section>
 
 <section class="block faq" id="faq" style="padding-top:0"><div class="wrap">
-  <div class="head reveal"><div><span class="kicker">Perguntas frequentes</span><h2>Dúvidas sobre a <em>consultoria</em>.</h2></div></div>
+  <div class="head reveal"><div><span class="kicker">Perguntas frequentes</span><h2>Dúvidas sobre a consultoria.</h2></div></div>
   <details><summary>A consultoria serve para quem é de fora do Rio?</summary><p>Sim. A Conversa técnica e a Compra Certa são feitas por videochamada e WhatsApp, de qualquer lugar do Brasil. Só o Acompanhamento e a avaliação presencial de usada são no Rio de Janeiro.</p></details>
   <details><summary>O Mário indica uma marca porque é parceiro dela?</summary><p>Não. A indicação parte do seu uso, do seu orçamento e do que ele viu pilotando. Ele não ganha comissão de loja nem de marca — se a moto de uma marca parceira não for a melhor para você, ele fala.</p></details>
   <details><summary>Serve para comprar moto usada?</summary><p>Serve. Na Compra Certa o Mário analisa os anúncios que você encontrar, e no Usada sem susto avalia a moto antes de você pagar.</p></details>
@@ -503,7 +542,7 @@ footer a:hover{color:var(--paper)}
   <div class="marcas-grid">
     <div class="reveal">
       <span class="kicker">Para marcas e concessionárias</span>
-      <h2>Quem anda com o Mário aparece para <em>quem vai comprar</em>.</h2>
+      <h2>Quem anda com o Mário aparece para quem vai comprar.</h2>
       <p class="lead" style="margin-top:24px">A audiência do AutoMoto Connection é de quem está escolhendo a próxima moto. Uma avaliação pelo Método Serrinha tem independência editorial: o conteúdo pago é identificado e a opinião continua do Mário. É isso que faz o público confiar.</p>
       <div style="margin-top:32px;display:flex;gap:14px;flex-wrap:wrap">
         <a class="btn btn-gold" href="https://wa.me/5521964191980?text=Ol%C3%A1%20M%C3%A1rio!%20Represento%20uma%20marca%20e%20quero%20o%20m%C3%ADdia%20kit." target="_blank" rel="noopener">Pedir o mídia kit</a>
