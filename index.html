@@ -372,6 +372,24 @@ section.block{padding:clamp(96px,12vw,160px) 0}
 
 .cine .kicker,.ed .kicker{color:#e6c98f;text-shadow:0 1px 10px rgba(0,0,0,.9),0 0 2px rgba(0,0,0,.8)}
 @media(max-width:700px){.cine-shade{background:linear-gradient(0deg,rgba(5,5,5,.94) 0%,rgba(5,5,5,.7) 45%,rgba(5,5,5,.62) 100%)!important}}
+
+/* ===== v6 · legibilidade ===== */
+.anat-note,.duo-note,.nums .src{color:rgba(244,239,230,.72)!important}
+.chap small,.plan .price small,.dark .after,.scroll-cue{color:rgba(244,239,230,.8)!important}
+.brands,.num span,.seen span,footer{color:rgba(244,239,230,.82)!important}
+.chap p,.cine .sub{color:rgba(244,239,230,.88)!important}
+:root{--muted:#4d4943;--brass-txt:#6e5222}
+@media(max-width:700px){
+  .kicker,.cred small,.chap .n,.chap small,.meta,.spec,.plan small,.anat-note,.nums .src,.duo figcaption span,.seen small,.test .badge{font-size:12px!important;letter-spacing:.1em!important}
+  .cine .sub,.lead,p{font-size:max(16px,1em)}
+  .duo figcaption{background:linear-gradient(0deg,rgba(5,5,5,.94),rgba(5,5,5,.55) 70%,rgba(5,5,5,0))!important}
+}
+
+.anat .kicker{color:#e6c98f!important;opacity:1!important}
+@media(max-width:700px){
+  .anat-note{display:none}
+  .anat-head::after{content:"Ilustração gerada por computador · Dados técnicos: Triumph";display:block;margin-top:12px;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:rgba(244,239,230,.6)}
+}
 </style>
 </head>
 <body>
